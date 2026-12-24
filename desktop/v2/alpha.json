@@ -1,7 +1,7 @@
 {
   "version": "0.9.4",
   "notes": "- Files renamed or moved on another device follow on this PC.\n- What cannot be sent is listed with its reason, and stays on your computer.\n- A folder deleted in File Explorer goes to the Trash as one item.\n- Folders shared with you open in the app.\n- New files you add to a folder somebody else shared stay on your PC for now.\n- Available offline really keeps files on this Mac.\n- Another account can sync on the same Mac.\n- Changing accounts keeps changes that were never sent.\n- Search uses much less of your computer.\n- Deleting an account says that a plan bought through Apple goes on.\n",
-  "pub_date": "2026-12-24T03:27:16Z",
+  "pub_date": "2026-12-24T03:47:41Z",
   "product": "desktop",
   "channel": "alpha",
   "platforms": {
@@ -14,6 +14,11 @@
       "url": "https://releases.beebeeb.io/desktop/artifacts/0.9.4/Beebeeb_0.9.4_x64-setup.exe",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUl4L0VTRmpTL3ZQeE9XWWtxWEhZNHRKOWc0cHNsdTVLUUxobHJodUE0NGRpamRXcTV1ZWJpaEJNeWdNWEJtTXBYK0NJYlZMQnBCQnBXWnlXNnBzdkp2UkE4YUh5eXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDgyNzAzCWZpbGU6QmVlYmVlYl8wLjkuNF94NjQtc2V0dXAuZXhlCjkwWmFJYkMwOGlBd1g4N1NYMlhMK3I2Q2YwY3V2ZUp4ZVN5RlAxVVpGRWxGQktnRlBLK2N1aTNpZHZndHVvbDNvTTNIQnE4TzJ0TENmZXZsYWZTdkJ3PT0K",
       "size": 47266128
+    },
+    "darwin-aarch64": {
+      "url": "https://releases.beebeeb.io/desktop/artifacts/0.9.4/Beebeeb_0.9.4_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUl4L0VTRmpTL2s5K3VLZGd0cUxpOTc1UUQwSTJ0L2lmZXN1UGhkaGorQm1hMFNKeWcvemdsODVHUzJoZ3ZyWFRxbGRNcHpIM2pPc2ZZc2NRVEF0dENLb1l1UG5mb2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDg0MDYxCWZpbGU6QmVlYmVlYl8wLjkuNF9hYXJjaDY0LmFwcC50YXIuZ3oKMEZVS1J0R2tvdWFpaWxXYkd4bWNqWDZubitVaDUxa0NOTzRMYjMwVEVKcnJkUmlKOFdMY3JVMjNlUWhxQXNBUUxKM2VQTENGZ2MxaCtocUZMM3lFQnc9PQo=",
+      "size": 64992844
     }
   }
 }
