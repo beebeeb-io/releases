@@ -1,7 +1,7 @@
 {
   "version": "0.9.5",
   "notes": "- New files and folders you add to a folder somebody else shared are sent.\n- Mac: a file you drag out of Finder's Trash comes back in your account.\n- Many small files are sent side by side.\n- Changes from other devices come in during a long upload.\n- Windows: folders that OneDrive moved can be backed up.\n- A partly downloaded file on Windows can be downloaded again.\n- Mac: a click on a notification opens what it is about.\n- Mac: a new file you throw away before it was sent stays away.\n- Mac: menus show the keys of a Mac.\n- Less work for your computer with very many files.\n",
-  "pub_date": "2026-12-25T09:36:37Z",
+  "pub_date": "2026-12-25T09:42:36Z",
   "product": "desktop",
   "channel": "alpha",
   "platforms": {
@@ -14,6 +14,11 @@
       "url": "https://releases.beebeeb.io/desktop/artifacts/0.9.5/Beebeeb_0.9.5_x64-setup.exe",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUl4L0VTRmpTL2lBbmhyT2w0SGJvWmRnQWV4ZEt6aDhWYUFhUGNwekdyRTJNQkdjTHhEODZTV0owZ2dpTVdrY2pKSlpHY2FmL3ZGRUFYZmZXUnl1NFR3MXgzakx1bmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTkxMjE1CWZpbGU6QmVlYmVlYl8wLjkuNV94NjQtc2V0dXAuZXhlClp6RTFhT2oyL1FLenFRWkNPS3A0Zm45eldqZkgzTjI0cXBWZTNIVDJqQW81dzFOV0FjNEZOYm9uZmxTQVUrRVdyRVVwRmRpZVVBSmxSUEhPTUFMZkJBPT0K",
       "size": 47806840
+    },
+    "darwin-aarch64": {
+      "url": "https://releases.beebeeb.io/desktop/artifacts/0.9.5/Beebeeb_0.9.5_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUl4L0VTRmpTL294M0ZEY0JHZUNLZ0JtaUk1S3hERU1MQ0dYZU91U2FqNEtoR1lTZDJrMzR1NGMzMHdCOEs0akVWcjlsV3IxcUpCUzhOTCtaUWl1RXZMYWxIcS9rUVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTkxNzU2CWZpbGU6QmVlYmVlYl8wLjkuNV9hYXJjaDY0LmFwcC50YXIuZ3oKeFVnTEVEb2FxK2hvY3oxYyttVGIzaFFiUDZFQmEvTFFBWHg5OVZCZmFhK1I3VnZjdVBaY0NzTTZmMUxzWmJPZHRqWTJEMm1JejJ0ZmRkZ1dxREZzQ3c9PQo=",
+      "size": 65954357
     }
   }
 }
