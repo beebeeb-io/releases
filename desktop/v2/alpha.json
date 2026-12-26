@@ -1,24 +1,19 @@
 {
-  "version": "0.9.5",
-  "notes": "- New files and folders you add to a folder somebody else shared are sent.\n- Mac: a file you drag out of Finder's Trash comes back in your account.\n- Many small files are sent side by side.\n- Changes from other devices come in during a long upload.\n- Windows: folders that OneDrive moved can be backed up.\n- A partly downloaded file on Windows can be downloaded again.\n- Mac: a click on a notification opens what it is about.\n- Mac: a new file you throw away before it was sent stays away.\n- Mac: menus show the keys of a Mac.\n- Less work for your computer with very many files.\n",
-  "pub_date": "2026-12-25T09:42:36Z",
+  "version": "0.9.6",
+  "notes": "- All your PCs need this update: update each one.\n- Was Beebeeb installed for all users of a PC? Windows asks for an administrator's permission, and other people on that PC install Beebeeb themselves.\n- Changes you make are sent within seconds.\n- Windows: Undo of a deleted folder brings back all its files.\n- With an upload limit, small files go beside a large one.\n- Photos you add stand under the day they were taken.\n- A photo opens at once and then sharpens.\n- Mac: large folders open much faster in Finder.\n- Mac: a start at login shows only the b in the menu bar.\n- New folders you move into a shared folder are sent.\n- Signing in again asks for your password once.\n- Less work for your computer with very many files.\n",
+  "pub_date": "2026-12-26T22:00:53Z",
   "product": "desktop",
   "channel": "alpha",
   "platforms": {
     "windows-x86_64": {
-      "url": "https://releases.beebeeb.io/desktop/artifacts/0.9.5/Beebeeb_0.9.5_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUl4L0VTRmpTL2lBbmhyT2w0SGJvWmRnQWV4ZEt6aDhWYUFhUGNwekdyRTJNQkdjTHhEODZTV0owZ2dpTVdrY2pKSlpHY2FmL3ZGRUFYZmZXUnl1NFR3MXgzakx1bmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTkxMjE1CWZpbGU6QmVlYmVlYl8wLjkuNV94NjQtc2V0dXAuZXhlClp6RTFhT2oyL1FLenFRWkNPS3A0Zm45eldqZkgzTjI0cXBWZTNIVDJqQW81dzFOV0FjNEZOYm9uZmxTQVUrRVdyRVVwRmRpZVVBSmxSUEhPTUFMZkJBPT0K",
-      "size": 47806840
+      "url": "https://releases.beebeeb.io/desktop/artifacts/0.9.6/Beebeeb_0.9.6_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUl4L0VTRmpTL2x1M3Zsa3UxbHNINkR1U0dGRkFnamZhd0RWOEZvUzF0M3pGemxHRW5waHNqTFlUN3FzdFZhd0lCbjkwaGFuNk05REJROWZGWkxZTFdDTndhNDM3a1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzIyMjk0CWZpbGU6QmVlYmVlYl8wLjkuNl94NjQtc2V0dXAuZXhlCjZGK1p2Z3NzVzlNSnhuVTFiaWh4cS94V25VelZyUnhXVFRzdjRIa1VUTzRvd3FYTEJ5eWI5WklkeUl5MmxtK1JvSE9DRTBiZEVYQWN0LzJBODZIVEFBPT0K",
+      "size": 48130232
     },
     "windows-x86_64-nsis": {
-      "url": "https://releases.beebeeb.io/desktop/artifacts/0.9.5/Beebeeb_0.9.5_x64-setup.exe",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUl4L0VTRmpTL2lBbmhyT2w0SGJvWmRnQWV4ZEt6aDhWYUFhUGNwekdyRTJNQkdjTHhEODZTV0owZ2dpTVdrY2pKSlpHY2FmL3ZGRUFYZmZXUnl1NFR3MXgzakx1bmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTkxMjE1CWZpbGU6QmVlYmVlYl8wLjkuNV94NjQtc2V0dXAuZXhlClp6RTFhT2oyL1FLenFRWkNPS3A0Zm45eldqZkgzTjI0cXBWZTNIVDJqQW81dzFOV0FjNEZOYm9uZmxTQVUrRVdyRVVwRmRpZVVBSmxSUEhPTUFMZkJBPT0K",
-      "size": 47806840
-    },
-    "darwin-aarch64": {
-      "url": "https://releases.beebeeb.io/desktop/artifacts/0.9.5/Beebeeb_0.9.5_aarch64.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUl4L0VTRmpTL294M0ZEY0JHZUNLZ0JtaUk1S3hERU1MQ0dYZU91U2FqNEtoR1lTZDJrMzR1NGMzMHdCOEs0akVWcjlsV3IxcUpCUzhOTCtaUWl1RXZMYWxIcS9rUVFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTkxNzU2CWZpbGU6QmVlYmVlYl8wLjkuNV9hYXJjaDY0LmFwcC50YXIuZ3oKeFVnTEVEb2FxK2hvY3oxYyttVGIzaFFiUDZFQmEvTFFBWHg5OVZCZmFhK1I3VnZjdVBaY0NzTTZmMUxzWmJPZHRqWTJEMm1JejJ0ZmRkZ1dxREZzQ3c9PQo=",
-      "size": 65954357
+      "url": "https://releases.beebeeb.io/desktop/artifacts/0.9.6/Beebeeb_0.9.6_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUl4L0VTRmpTL2x1M3Zsa3UxbHNINkR1U0dGRkFnamZhd0RWOEZvUzF0M3pGemxHRW5waHNqTFlUN3FzdFZhd0lCbjkwaGFuNk05REJROWZGWkxZTFdDTndhNDM3a1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzIyMjk0CWZpbGU6QmVlYmVlYl8wLjkuNl94NjQtc2V0dXAuZXhlCjZGK1p2Z3NzVzlNSnhuVTFiaWh4cS94V25VelZyUnhXVFRzdjRIa1VUTzRvd3FYTEJ5eWI5WklkeUl5MmxtK1JvSE9DRTBiZEVYQWN0LzJBODZIVEFBPT0K",
+      "size": 48130232
     }
   }
 }
