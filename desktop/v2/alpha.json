@@ -1,7 +1,7 @@
 {
   "version": "0.9.6",
   "notes": "- All your PCs need this update: update each one.\n- Was Beebeeb installed for all users of a PC? Windows asks for an administrator's permission, and other people on that PC install Beebeeb themselves.\n- Changes you make are sent within seconds.\n- Windows: Undo of a deleted folder brings back all its files.\n- With an upload limit, small files go beside a large one.\n- Photos you add stand under the day they were taken.\n- A photo opens at once and then sharpens.\n- Mac: large folders open much faster in Finder.\n- Mac: a start at login shows only the b in the menu bar.\n- New folders you move into a shared folder are sent.\n- Signing in again asks for your password once.\n- Less work for your computer with very many files.\n",
-  "pub_date": "2026-12-26T22:00:53Z",
+  "pub_date": "2026-12-26T22:07:45Z",
   "product": "desktop",
   "channel": "alpha",
   "platforms": {
@@ -14,6 +14,11 @@
       "url": "https://releases.beebeeb.io/desktop/artifacts/0.9.6/Beebeeb_0.9.6_x64-setup.exe",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUl4L0VTRmpTL2x1M3Zsa3UxbHNINkR1U0dGRkFnamZhd0RWOEZvUzF0M3pGemxHRW5waHNqTFlUN3FzdFZhd0lCbjkwaGFuNk05REJROWZGWkxZTFdDTndhNDM3a1FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzIyMjk0CWZpbGU6QmVlYmVlYl8wLjkuNl94NjQtc2V0dXAuZXhlCjZGK1p2Z3NzVzlNSnhuVTFiaWh4cS94V25VelZyUnhXVFRzdjRIa1VUTzRvd3FYTEJ5eWI5WklkeUl5MmxtK1JvSE9DRTBiZEVYQWN0LzJBODZIVEFBPT0K",
       "size": 48130232
+    },
+    "darwin-aarch64": {
+      "url": "https://releases.beebeeb.io/desktop/artifacts/0.9.6/Beebeeb_0.9.6_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUl4L0VTRmpTL3FnNThPREtkNlJaWm84UTdOcmxERlU5N05TZWdyQVZDRGU1a0VrM0NnQnZMeGM2YnUwRmJFN0Urc0JYT3AyanR3RmJBa1hWUkdSeWxxclpsZUp2ZndjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzIyODY0CWZpbGU6QmVlYmVlYl8wLjkuNl9hYXJjaDY0LmFwcC50YXIuZ3oKUjRyaHkxUU5wNFFCRG85cXNFeFJlOVpDYW9uLzZ2dGYxNm9NdmVPRXozUCtTRzVQS0xqalQrNElCSW9Xd1BpanVwdVl2bmR2a3FKaThxVmRKN29TRGc9PQo=",
+      "size": 66398935
     }
   }
 }
