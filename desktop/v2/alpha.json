@@ -1,7 +1,7 @@
 {
   "version": "0.9.7",
   "notes": "- All your PCs need this update: update each one.\n- Was Beebeeb installed for all users of a PC? Windows asks for an administrator's permission, and other people on that PC install Beebeeb themselves.\n- Mac: what others share with you stands in Finder, in \"Shared with me\". You can open and copy it there.\n- Mac: shared files can be made available offline.\n- Windows: folders shared with you under the same name get a place each.\n- Mac: signed in to another Beebeeb app? Continue with that account, with Touch ID.\n- Signing out ends your session on our servers first.\n- Cancelling the deletion of your account goes on when you leave the page.\n- A sheet asks about what you typed last when you leave it.\n- What waits to be sent is counted right after you throw a new file away.\n",
-  "pub_date": "2026-12-27T05:41:59Z",
+  "pub_date": "2026-12-27T05:47:06Z",
   "product": "desktop",
   "channel": "alpha",
   "platforms": {
@@ -14,6 +14,11 @@
       "url": "https://releases.beebeeb.io/desktop/artifacts/0.9.7/Beebeeb_0.9.7_x64-setup.exe",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUl4L0VTRmpTL25WUjNWTkhJbWNVYUNlZFNiejkrN1ovUk5VeHRiZEROK2R1b1Z6WTd6S0Nqd0tpN1VzbHZuSnpweUpldWQ0eng4UTFxZUk5Y0FGT1U5TmVubjRTbXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzQ5OTY0CWZpbGU6QmVlYmVlYl8wLjkuN194NjQtc2V0dXAuZXhlClJBOXN0bmdwV3lNZFdIUm5iWVhNeE9Ya3hIdHRYMGZQaHVoTXdIL0FkUVl5OGM4U1F6MElHTFlld1BwUHF3ajJYRlpUVXA0ZE5tS3FFRGtWcTFBK0J3PT0K",
       "size": 48289472
+    },
+    "darwin-aarch64": {
+      "url": "https://releases.beebeeb.io/desktop/artifacts/0.9.7/Beebeeb_0.9.7_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUl4L0VTRmpTL2k1MUF4NTNRSmwwb3FkeXhZTlhuOVdRaDh2dlhLcSs0ci85YlFKbUlQS0xZZHRiVTNVRFU3QmNIUGJ6V0EwR05uL0N3NzZoWUFhVkh5MUhxZGtwdFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzUwNDI1CWZpbGU6QmVlYmVlYl8wLjkuN19hYXJjaDY0LmFwcC50YXIuZ3oKWUxWNGpmM0RwYkxJMWxyYlRhQXlrbnRYM0Exd2NCcGNBNFllQ2dUZXhhTktEaHUwWGNreDZqZmF0MEE0RDhYWmhtTW1RaUZZdC93NlRvMnNzU3UrRGc9PQo=",
+      "size": 66644474
     }
   }
 }
