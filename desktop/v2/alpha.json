@@ -1,7 +1,7 @@
 {
   "version": "0.9.12",
   "notes": "- Do you come from 0.8.25? All your PCs need this update: update each one.\n- A new account can start the free trial in the app, without a card.\n- After a power cut, a file that was left empty is not sent as a new version.\n- A folder deleted while a program is in it is gone here and in your account.\n- After a lock, an open text is as you left it, without a question.\n- A document made and saved offline is sent as one file, with your last words.\n- \"Sync stopped\" is only said when the sync stopped. Otherwise it says Offline.\n- Changes in shared folders arrive while a large file goes up.\n- Backups of your other devices are shown with their folders.\n- On a Mac, a save is in Finder at once.\n- The copy made when two devices change one file is in File Explorer too.\n- Repairs in keeping files, saving, signing in and sharing.\n",
-  "pub_date": "2027-01-01T17:19:36Z",
+  "pub_date": "2027-01-01T17:27:39Z",
   "product": "desktop",
   "channel": "alpha",
   "platforms": {
@@ -14,6 +14,11 @@
       "url": "https://releases.beebeeb.io/desktop/artifacts/0.9.12/Beebeeb_0.9.12_x64-setup.exe",
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUl4L0VTRmpTL3FTK2l4b2RaRmlLSWRsZlB1WHdCa2psY1NsOC9IcnRLd0EzTDRLbTVyVFZjc0pkV01UM2ZpWU1jZ0lsdUhiTk5EVVp3cTZGbXhJRXg3SXFQeVQzbXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODIzNTkwCWZpbGU6QmVlYmVlYl8wLjkuMTJfeDY0LXNldHVwLmV4ZQpmMlBnSDV4QzNFL1N1RGFvbXBremVaektpcEx2WnJsYU9LVHhmOUMrNytsanB1NGNQWUlINHdoUVJIdDY0KzhST0NFcTk5eC96T0JGaWxpTWRwZDlBdz09Cg==",
       "size": 49074744
+    },
+    "darwin-aarch64": {
+      "url": "https://releases.beebeeb.io/desktop/artifacts/0.9.12/Beebeeb_0.9.12_aarch64.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSSUl4L0VTRmpTL2hsSDNXSzlkTm9sRnYvMmtQeFd4Y1RXK3Y2YVQwT0ZYWmVNaXE4TEpMNVpFQi9UZEN5QjhMR2dkd3pSbmM2TCttSStORFhyWFJFNjE0OWpYSFlwNndFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI0NDU4CWZpbGU6QmVlYmVlYl8wLjkuMTJfYWFyY2g2NC5hcHAudGFyLmd6CkhTNG5TZWpTb1c3bklaUTBkbllzanFMUjh4NGhiNjhtanMxTHRiRlFzYUxSNzZ6SHJHYkIxUWFPd2dxUjV4UFY0MW4xZnNXb2paR0ZwUUFWVi9KYkN3PT0K",
+      "size": 68027178
     }
   }
 }
